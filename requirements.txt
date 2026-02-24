@@ -1,0 +1,10 @@
+playwright
+pytest
+pytest-playwright
+pytest-xdist
+pytest-html
+pytest-rerunfailures
+python-dotenv
+allure-pytest
+loguru
+requests

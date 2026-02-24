@@ -1,0 +1,11 @@
+{
+  "qa": {    
+    "base_url": "https://practicetestautomation.com/practice-test-login/",
+    "username": "student",
+    "password": "Password123",
+    "invalid_username": "invalid_user",
+    "invalid_password": "InvalidPass!"
+   
+  }
+
+}
